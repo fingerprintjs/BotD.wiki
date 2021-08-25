@@ -6,7 +6,8 @@ Yes, you can. Currently, we create a free token for everyone and look forward to
 
 ### What are your API rate limits? What if I exhaust a 1M per month quota?
 
-Our soft limit is 1M API calls per month, but we won't block your token even if you exceed it without discussing with you first.
+We don't have a rate limit while in beta.
+We have a soft total usage limit of 1M API calls per month, but we won't block your token even if you exceed it without discussing with you first.
 
 ### My token can be stolen because all request information that is sent from the end-user's browser is open. How to prevent it?
 
