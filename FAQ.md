@@ -6,23 +6,25 @@ Yes, you can. Currently, we create a free token for everyone and look forward to
 
 ### What are your API rate limits? What if I exhaust a 1M per month quota?
 
-We declare a 1M per month quota, we won't block you until you exceed the month quota several times.
+Our soft limit is 1M API calls per month, but we won't block your token even if you exceed it without discussing with you first.
 
 ### My token can be stolen because all request information that is sent from the client's browser is open. How to prevent it?
 
-We will have a token management service where you can do request filtering, e.x. allow using the token only from example.com. It will be announced as soon as ready.
+We will have a token management solution where you'll be able to do request filtering, i.e. allow using your token only from your domain (e.g. example.com). It will be announced as soon as it's ready.
 
-### Can you provide a server code to host it on my own server?
+### Can you provide your server API code for self-hosting?
 
-Unfortunately, server code is closed source, otherwise, hackers can use it to avoid our system. So, we don't have any on-premise solutions for now.
+Currently our server-side code is not open, otherwise, hackers could read it to learn how to avoid our system. We might have an on-prem solution later.
 
-### Any users see the request to botd.fpapi.io from my web service. How to avoid it?
+### My end-users can see your server-side API URL in developer tools. Is there a way to avoid it?
 
-You can use your own endpoint which will forward the request to botd.fpapi.io. It's easy to do it if you use cloud integration, e.x. [Cloudflare](https://github.com/fingerprintjs/botd-integrations/tree/main/cloudflare).
+It's easy to do with our [cloud integrations](fingerprintjs/botd-integrations). 
+For example you can set up a [CloudFlare](https://github.com/fingerprintjs/botd-integrations/tree/main/cloudflare) worker on your own subdomain and send all requests there.
 
-### Can Botd return false-positive results? What's the accuracy?
+### Can BotD return false positives? What's your accuracy?
 
-We don't have exact numbers for now. We are improving our Botd every day. If a false-positive result is critical for you, we suggest to give a chance for the user (if Botd says that it's a bot) by asking captcha or any other challenges. 
+We don't have exact numbers for now. We are improving our Botd daily and have a dedicated R&D team that is always looking for new ways to perform JavaScript bot detection. 
+ 
 
 
  
