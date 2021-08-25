@@ -21,9 +21,10 @@ Currently our server-side code is not open, otherwise, hackers could read it to 
 It's easy to do with our [cloud integrations](https://github.com/fingerprintjs/botd-integrations). 
 For example you can set up a [CloudFlare](https://github.com/fingerprintjs/botd-integrations/tree/main/cloudflare) worker on your own subdomain and send all requests there.
 
-### Can BotD return false positives? What's your accuracy?
+### Can Botd return false positives? What's your accuracy?
 
-We don't have exact numbers for now. We are improving our Botd daily and have a dedicated R&D team that is always looking for new ways to perform JavaScript bot detection. 
+We don't have exact accuracy numbers for now; even though false positive identifications are possible, they are very rate.
+We are improving our Botd daily and have a dedicated R&D team that is always looking for new ways to perform JavaScript bot detection. 
  
 
 
