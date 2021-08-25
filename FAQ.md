@@ -1,5 +1,3 @@
-# FAQ:
-
 ### Can I use Botd for free
 
 Yes, you can. Currently, we create a free token for everyone and look forward to your feedback.
