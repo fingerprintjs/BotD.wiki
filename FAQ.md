@@ -23,8 +23,8 @@ For example you can set up a [CloudFlare](https://github.com/fingerprintjs/botd-
 
 ### Can Botd return false positives? What's your accuracy?
 
-We don't have exact accuracy numbers for now; even though false positive identifications are possible, they are very rate.
-We are improving our Botd daily and have a dedicated R&D team that is always looking for new ways to perform JavaScript bot detection. 
+We don't have exact accuracy numbers for now; even though false positive identifications are possible, they are very rare.
+We are improving our bot detection daily and have a dedicated R&D team that is always looking for new ways to improve our JavaScript bot detection. 
  
 
 
