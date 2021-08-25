@@ -8,13 +8,13 @@ Yes, you can. Currently, we create a free token for everyone and look forward to
 
 Our soft limit is 1M API calls per month, but we won't block your token even if you exceed it without discussing with you first.
 
-### My token can be stolen because all request information that is sent from the client's browser is open. How to prevent it?
+### My token can be stolen because all request information that is sent from the end-user's browser is open. How to prevent it?
 
 We will have a token management solution where you'll be able to do request filtering, i.e. allow using your token only from your domain (e.g. example.com). It will be announced as soon as it's ready.
 
 ### Can you provide your server API code for self-hosting?
 
-Currently our server-side code is not open, otherwise, hackers could read it to learn how to avoid our system. We might have an on-prem solution later.
+Currently our server-side code is not open, otherwise, hackers could read it to learn how to avoid our system. We might have an on-premises solution later.
 
 ### My end-users can see your server-side API URL in developer tools. Is there a way to avoid it?
 
