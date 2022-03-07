@@ -27,11 +27,11 @@ We are improving our bot detection daily and have a dedicated R&D team that is a
 
 ### What range of probability scores can I consider the client to be a human?
 
-We can divide range 0.0 - 1.0 into 4 blocks:
-* [0.0, 0.25) human
-* [0.25, 0.5) possibly human
-* [0.5, 0.75) possibly bot
-* [0.75, 1.0] bot
+We can divide range [0.0 - 1.0] into 4 blocks:
+* [0.0, 0.25) - human
+* [0.25, 0.5) - possibly human
+* [0.5, 0.75) - possibly bot
+* [0.75, 1.0] - bot
 
 Then, you can make your decision depends on your use case.
 
